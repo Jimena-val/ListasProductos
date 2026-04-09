@@ -30,7 +30,7 @@ fun PantallaProductos(categoria: String) {
 
         LazyColumn {
             // 🔹 Lista de productos
-            items(productos) { producto ->
+            items(productosFiltrados) { producto ->
                 ProductoCard(producto)
             }
         }
