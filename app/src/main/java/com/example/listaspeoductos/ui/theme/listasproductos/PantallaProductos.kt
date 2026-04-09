@@ -21,15 +21,12 @@ fun PantallaProductos(categoria: String) {
     Column(
         modifier = Modifier.fillMaxSize()
     ) {
-
         Text(
             text = "Categoría: $categoria",
             style = MaterialTheme.typography.titleLarge,
             modifier = Modifier.padding(16.dp)
         )
-
         LazyColumn {
-            // 🔹 Lista de productos
             items(productosFiltrados) { producto ->
                 ProductoCard(producto)
             }

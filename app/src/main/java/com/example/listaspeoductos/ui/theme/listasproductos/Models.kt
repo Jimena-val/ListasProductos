@@ -13,7 +13,6 @@ data class Producto(
     val categoria: String
 )
 
-// 🔹 Categorías
 val categorias = listOf(
     Categoria("Originals", R.drawable.originals),
     Categoria("Calzado", R.drawable.calzado),
@@ -22,7 +21,6 @@ val categorias = listOf(
     Categoria("Bolsos", R.drawable.bolsos)
 )
 
-// 🔹 Productos de ejemplo
 val productos = listOf(
     Producto("Top Deportivo Power Soporte Ligero", "$999", R.drawable.img1, categoria = "Originals"),
     Producto("Bolero PrimeLift Essentials Workout Contour", "$649", R.drawable.img2, categoria = "Originals"),

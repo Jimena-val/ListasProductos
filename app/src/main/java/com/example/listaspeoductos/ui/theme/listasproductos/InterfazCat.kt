@@ -31,8 +31,6 @@ fun InterfazCat(navController: NavController) {
         modifier = Modifier.fillMaxSize()
     ) {
         LazyColumn {
-
-            // 🔹 HEADER
             item {
                 Row(
                     modifier = Modifier
@@ -61,8 +59,6 @@ fun InterfazCat(navController: NavController) {
                     letterSpacing = 0.1.sp
                 )
             }
-
-            // 🔹 SOLO CATEGORÍAS
             item {
                 LazyRow(
                     modifier = Modifier
@@ -91,9 +87,7 @@ fun InterfazCat(navController: NavController) {
                                     modifier = Modifier.size(190.dp)
                                 )
                             }
-
                             Spacer(modifier = Modifier.height(4.dp))
-
                             Text(text = categoria.nombre)
                         }
                     }
